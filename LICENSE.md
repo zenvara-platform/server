@@ -15,4 +15,13 @@ You may **not**:
 
 This repository's non-binary content (README, templates, policies) is © Zenvara and provided for reference.
 
+## Third-party components
+
+**Microsoft Visual C++ runtime.** The Windows build embeds `vcruntime140.dll`, Microsoft
+*Distributable Code*. It is redistributed unmodified, as the Microsoft Visual Studio licence terms
+and the `REDIST` list published with Visual Studio as `redist.txt` permit
+([visualstudio.microsoft.com/license-terms](https://visualstudio.microsoft.com/license-terms/)).
+Microsoft owns that file and retains all rights in it; your use of it is governed by those terms
+alongside your Zenvara licence agreement.
+
 For licensing questions, contact us via [zenvara.ai/contact](https://zenvara.ai/contact).

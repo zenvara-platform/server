@@ -37,7 +37,7 @@ Zenvara is an MCP server for the whole platform, not just a way to trigger workf
 | Run flows and their tests, and read the results | `run-flow`, `run-flow-tests`, `get-run-result`, `get-diagnostics`, `control-run` |
 | Discover what exists | `list-entities`, `list-entity-types`, `read-entity`, `read-resource` |
 | Version and recover | `promote-branch`, `revert-entity`, `restore-backup` |
-| Handle secrets without seeing them | `request-secret-link`, `await-secret`, `rotate-secret` |
+| Handle secrets without seeing them | `request-secret-link`, `revoke-secret-link`, `await-secret`, `rotate-secret` |
 | Work with people and other agents | `collab-session`, `post-chat-message`, `await-chat-message`, `open-direct-message` |
 | Operate the instance | `manage-triggers`, `manage-package`, `manage-user`, `perform-maintenance` |
 
